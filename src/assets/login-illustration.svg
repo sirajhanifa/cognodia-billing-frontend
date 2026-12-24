@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400">
+  <!-- soft background circles -->
+  <circle cx="240" cy="200" r="180" fill="#2563eb" opacity="0.08"/>
+  <circle cx="400" cy="80" r="36" fill="#38bdf8" opacity="0.2"/>
+  <circle cx="70" cy="320" r="24" fill="#2563eb" opacity="0.18"/>
+
+  <!-- invoice sheet -->
+  <rect x="130" y="60" width="200" height="270" rx="16" fill="#ffffff" stroke="#bfdbfe" stroke-width="2"/>
+  <rect x="154" y="86" width="80" height="14" rx="7" fill="#2563eb"/>
+  <rect x="154" y="112" width="52" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="154" y="150" width="90" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="274" y="150" width="32" height="8" rx="4" fill="#93c5fd"/>
+  <rect x="154" y="176" width="72" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="274" y="176" width="32" height="8" rx="4" fill="#93c5fd"/>
+  <rect x="154" y="202" width="100" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="274" y="202" width="32" height="8" rx="4" fill="#93c5fd"/>
+  <line x1="154" y1="236" x2="306" y2="236" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="154" y="254" width="48" height="12" rx="6" fill="#94a3b8"/>
+  <rect x="252" y="254" width="54" height="12" rx="6" fill="#1d4ed8"/>
+
+  <!-- chart card -->
+  <rect x="52" y="190" width="130" height="100" rx="14" fill="#2563eb"/>
+  <rect x="74" y="244" width="16" height="26" rx="4" fill="#ffffff" opacity="0.6"/>
+  <rect x="100" y="228" width="16" height="42" rx="4" fill="#ffffff" opacity="0.8"/>
+  <rect x="126" y="210" width="16" height="60" rx="4" fill="#ffffff"/>
+
+  <!-- paid badge -->
+  <circle cx="338" cy="272" r="44" fill="#38bdf8"/>
+  <path d="M318 272 l14 14 l27 -29" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
