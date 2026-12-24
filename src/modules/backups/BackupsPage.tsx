@@ -9,7 +9,7 @@ import Stack from '@mui/material/Stack'
 import Tooltip from '@mui/material/Tooltip'
 import Typography from '@mui/material/Typography'
 import { Download, History, Search } from 'lucide-react'
-import { api } from '../../api'
+import { api, API_URL } from '../../api'
 import { Button, Input, Modal, PageHeader, Table } from '../../components'
 import type { TableColumn } from '../../interfaces/component.interface'
 import type { Institution } from '../../interfaces/institution.interface'
@@ -33,7 +33,7 @@ const formatDateTime = (date: string) =>
 // api() only reads JSON, so the file download has its own request
 async function downloadFile(institution: Institution) {
   const token = localStorage.getItem('token')
-  const response = await fetch(`/api/backups/${institution._id}/download`, {
+  const response = await fetch(`${API_URL}/backups/${institution._id}/download`, {
     headers: token ? { Authorization: `Bearer ${token}` } : {},
   })
   if (response.status === 401) {

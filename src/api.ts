@@ -1,7 +1,10 @@
+// Backend address from .env
+export const API_URL = import.meta.env.VITE_API_URL
+
 // Calls the backend and adds the login token
 export async function api<T>(path: string, method = 'GET', body?: object): Promise<T> {
   const token = localStorage.getItem('token')
-  const response = await fetch(`/api${path}`, {
+  const response = await fetch(`${API_URL}${path}`, {
     method,
     headers: {
       'Content-Type': 'application/json',
